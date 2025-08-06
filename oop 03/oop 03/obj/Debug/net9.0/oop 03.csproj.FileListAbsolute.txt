@@ -1,0 +1,14 @@
+C:\Users\fc\Desktop\OOP 03\oop 03\oop 03\obj\Debug\net9.0\oop 03.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fc\Desktop\OOP 03\oop 03\oop 03\obj\Debug\net9.0\oop 03.AssemblyInfoInputs.cache
+C:\Users\fc\Desktop\OOP 03\oop 03\oop 03\obj\Debug\net9.0\oop 03.AssemblyInfo.cs
+C:\Users\fc\Desktop\OOP 03\oop 03\oop 03\obj\Debug\net9.0\oop 03.csproj.CoreCompileInputs.cache
+C:\Users\fc\Desktop\OOP 03\oop 03\oop 03\bin\Debug\net9.0\oop 03.exe
+C:\Users\fc\Desktop\OOP 03\oop 03\oop 03\bin\Debug\net9.0\oop 03.deps.json
+C:\Users\fc\Desktop\OOP 03\oop 03\oop 03\bin\Debug\net9.0\oop 03.runtimeconfig.json
+C:\Users\fc\Desktop\OOP 03\oop 03\oop 03\bin\Debug\net9.0\oop 03.dll
+C:\Users\fc\Desktop\OOP 03\oop 03\oop 03\bin\Debug\net9.0\oop 03.pdb
+C:\Users\fc\Desktop\OOP 03\oop 03\oop 03\obj\Debug\net9.0\oop 03.dll
+C:\Users\fc\Desktop\OOP 03\oop 03\oop 03\obj\Debug\net9.0\refint\oop 03.dll
+C:\Users\fc\Desktop\OOP 03\oop 03\oop 03\obj\Debug\net9.0\oop 03.pdb
+C:\Users\fc\Desktop\OOP 03\oop 03\oop 03\obj\Debug\net9.0\oop 03.genruntimeconfig.cache
+C:\Users\fc\Desktop\OOP 03\oop 03\oop 03\obj\Debug\net9.0\ref\oop 03.dll
